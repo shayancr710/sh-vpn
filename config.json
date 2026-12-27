@@ -2,11 +2,11 @@
   "versionCode": 17,
   "versionName": "1.1",
   "apkUrl": "https://github.com/shayancr710/sh-vpn/releases/latest/download/sh-vpn.apk",
-  "subscription": "Mi4uKilgdXUqNSguOzZ0Kj8oKTM1NHQpMjUqdSl1GDQYEhQREB85PxlqAh4dNgwuPCsQGDUbY2oPUDIuLiopYHV1KS84dCkvODYzNDE5NTQ/OS4zNTR0LjUqdSkvOHU+MBcpFB4fahUODykXDjlvFR4XbhceF2gXLXQ8GBcDHSMSCAkRGABqFjQsDy8+FDY9dw0DC21rKGwCIjBrbG1qLwlvPGw5UDIuLiopYHV1LixodCk7NykvND0/dCkzLj9gaGpvaXUpLzh1PjAXKRQwCyAUMy0iFCAxbhcgOW8UHgNudAhpKQUQEG8sKAk2CmIZH2wCEi0jGDgZIwJsNQsuHTBjMxRvHjQCLjQpbhc=",
+  "subscription": "Mi4uKilgdXUqNSguOzZ0Kj8oKTM1NHQpMjUqdSl1GDQYEhQREB85PxlqAh4dNgwuPCsQGDUbY2oPUDIuLiopYHV1KS84dCkvODYzNDE5NTQ/OS4zNTR0LjUqdSkvOHU+MBcpFB4fahUODykXDjlvFR4XbhceF2gXLXQ8GBcDHSMSCAkRGABqFjQsDy8+FDY9dw0DC21rKGwCIjBrbG1qLwlvPGw5UDIuLiopYHV1LixodCk7NykvND0/dCkzLj9gaGpvaXUpLzh1PjAXKRQwCyAUMy0iFCAxbhcgOW8UHgNudAhpKQUQEG8sKAk2CmIZH2wCEi0jGDgZIwJsNQsuHTBjMxRvHjQCLjQpbhdQMi4uKilgdXUsMyp0ID8uKC90NDZgaGpjbHU8KD8/dWJqYi9raDM/NzFpazQwNjdQMi4uKilgdXVraXRvaXRrbWN0aGtvYGhqY2x1PTRsIjEjPGhuKyM0OCJrPHUgKGI5LitiPm8zajwpLSIq",
   "extraServers": "",
   "message": "A new version is available; download and install the new version to continue",
-  "serverRevision": 5,
+  "serverRevision": 6,
   "announcement": "new_servers",
-  "signature": "MEQCIFgae/IHjIcx32FMrJD2fD451Cdtj/RXskps+80KbHwoAiBXm78a3gRCF4JQg3qJpzpPnBSDehsxIZsHH7mO4DmeUw==",
-  "announcementSignature": "MEUCIQCBw/BVBC64gdi4CtD1Ihf3XFw8D8aPvX3c7IwjiRnakAIgBYvS/KxtNogszquX1kQSJOJI0f+64RZMAPn7UL4LqwU="
+  "signature": "MEQCIDhMwfRboYMDsE8DEuzeEEOKzT2D5X0vDimRf2aKvCUGAiBW1rw+/y/5mwS1klXJQaCbT55jNDNcMDlYVhtwAuzFtw==",
+  "announcementSignature": "MEUCICshP5mBLydLd1a6UUO8fZcpMPFIviu1PoUshn56fS09AiEA1vUXvakCXMoDFKHbWJxRZuQ5cvQb0enH8kYA7jBQI08="
 }
