@@ -10,7 +10,7 @@ SH VPN is an Android application designed to provide a simple, modern, and user-
 
 ### ✨ Features
 
-* 🌍 Multiple Connection Methods
+* 🌍 Multiple Connection Methods: SH VPN servers, Mozilla (Firefox), Psiphon, Tor, Snowflake, obfs4, WebTunnel, Meek, Aether, and My servers
 
 * 🚀 Simple and Fast Connection Experience
 
@@ -25,6 +25,12 @@ SH VPN is an Android application designed to provide a simple, modern, and user-
 * 🎨 Modern User Interface
 
 * 📱 Android Compatible
+
+### ⬇️ Download
+
+Latest version: **1.2**
+
+[Download SH VPN](https://github.com/shayancr710/sh-vpn/releases/latest/download/sh-vpn.apk)
 
 ### ⚙️ Platform
 
