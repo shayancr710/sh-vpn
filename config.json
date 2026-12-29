@@ -2,11 +2,11 @@
   "versionCode": 20,
   "versionName": "1.2",
   "apkUrl": "https://github.com/shayancr710/sh-vpn/releases/latest/download/sh-vpn.apk",
-  "subscription": "Mi4uKilgdXUqOyk7KD07Lz50Mj80NjV0Myh1KS84dT4wFykVHhtrFCMtIhQgMW4UHjFqFw4xanQNGAsqC2IiN3cIAi07ago5EQ8gPW8vYykNAh53EDAVMGwcPywSLBRpaDk9",
+  "subscription": "Mi4uKilgdXUqOyk7KD07Lz50Mj80NjV0Myh1KS84dT4wFykVHhtrFCMtIhQgMW4UHjFqFw4xanQNGAsqC2IiN3cIAi07ago5EQ8gPW8vYykNAh53EDAVMGwcPywSLBRpaDk9UDIuLiopYHV1PT8udCk/KCwzOT8qKDMsOy4/dDk1N3UpKSl1KS84dT4wFykVHhsiFx4XKRcOOW8VHgtuFx4LaxcbdBgeDBhqEC0LMB8ONBcgBQ8pPQsWGDxjYw0SOxUfDSMRDQ1qFxcDMAsWaSk=",
   "extraServers": "",
   "message": "A new version is available; download and install the new version to continue",
-  "serverRevision": 11,
-  "announcement": "",
-  "signature": "MEUCIAjlFe+cC1Nxwx+Jl9nm/wvpBG+NtCbnRNzMAcM3uXuaAiEApE1HvUgeknhW1m2+HqjaDF8RT5c+fczaUr8vICnu2ao=",
-  "announcementSignature": "MEUCIQDhyrOH9JvMqcsI8VeL2EJqEvACnwKBNO80vqSD6WGxHwIgVnVq4pbFU7OVvG55MHF0m8u07jc1YFVXzxmg+BrHA+o="
+  "serverRevision": 12,
+  "announcement": "new_servers",
+  "signature": "MEUCIQCvrfqUsj1AiqhvznGKs6UCtKG5j4CNTQNUvph8cVm6fgIgOKm6ot6IT7ynDmgAhEZ8qaNNUwVqDoI386rzif8Gcm0=",
+  "announcementSignature": "MEUCID8FCzTbYLaoSLUAaemTio0nXIBtvs3s4E/5wSQKBYClAiEAnwMFjb+oZUUXjDcY/5WNtuS7Zf9cXvRXw1XTGUIn7Tg="
 }
